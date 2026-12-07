@@ -1,4 +1,4 @@
-# Олег Комчихин
+#
 
 **Data Analytics · Data Science · Machine Learning · NLP**
 
