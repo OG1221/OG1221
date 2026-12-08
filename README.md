@@ -1,4 +1,4 @@
-# Олег · портфолио
+#  · портфолио
 
 **Data Analytics · Data Science · Machine Learning · NLP**
 
